@@ -83,6 +83,7 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 - Uses the system clipboard for all yanks and pastes (`unnamedplus`).
 - Wraps long lines at word boundaries (`wrap`, `linebreak`).
 - Lets `h` and `l` cross line boundaries (`whichwrap`).
+- Shows hybrid line numbers: absolute on the cursor line, relative everywhere else (`number`, `relativenumber`).
 
 **`lua/config/keymaps.lua`**
 - Maps `Esc` in Normal mode to clear search highlights (`:nohlsearch`).

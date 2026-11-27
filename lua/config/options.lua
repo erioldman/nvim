@@ -8,3 +8,7 @@ vim.opt.linebreak = true
 -- Let h/l cross line boundaries (h at line start goes to end of previous line, l at line end goes to start of next)
 vim.opt.whichwrap:append("h,l")
 
+-- Hybrid line numbers: absolute on the cursor line, relative everywhere else
+vim.opt.number = true
+vim.opt.relativenumber = true
+
