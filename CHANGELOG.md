@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Neo-tree tree navigation: `-` moves the cursor to the parent directory and collapses the directory you were in (repeated presses fold the tree up level by level; no-op at the root). `gg` moves the cursor to the root and collapses every directory, keeping the root expanded.
+
 ## [0.5.0] - 2026-11-25
 
 ### Added

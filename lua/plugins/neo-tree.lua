@@ -102,6 +102,31 @@ return {
                             require("neo-tree.sources.filesystem.commands").open(state)
                         end
                     end, nowait = true },
+                    ["-"] = function(state)
+                        local node = state.tree:get_node()
+                        if not node then
+                            return
+                        end
+                        local dir = node.type == "directory" and node
+                            or state.tree:get_node(node:get_parent_id())
+                        if not dir then
+                            return
+                        end
+                        local parent_id = dir:get_parent_id()
+                        if not parent_id then
+                            return
+                        end
+                        local renderer = require("neo-tree.ui.renderer")
+                        if dir:is_expanded() then
+                            dir:collapse()
+                            renderer.redraw(state)
+                        end
+                        renderer.focus_node(state, parent_id, true)
+                    end,
+                    ["gg"] = function(state)
+                        require("neo-tree.sources.common.commands").close_all_nodes(state)
+                        require("neo-tree.ui.renderer").focus_node(state, state.path, true)
+                    end,
                 },
                 fuzzy_finder_mappings = {
                     ["<c-n>"] = function(state, scroll_padding)
