@@ -12,3 +12,10 @@ vim.opt.whichwrap:append("h,l")
 vim.opt.number = true
 vim.opt.relativenumber = true
 
+-- Indentation: 4 spaces instead of tabs
+vim.opt.expandtab = true
+vim.opt.shiftwidth = 4
+vim.opt.tabstop = 4
+vim.opt.softtabstop = 4
+vim.opt.smartindent = true
+

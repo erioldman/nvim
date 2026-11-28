@@ -4,6 +4,16 @@ All notable changes to this Neovim configuration will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Added
+
+- Indentation with 4 spaces instead of tabs (`expandtab`, `shiftwidth`, `tabstop`, `softtabstop` all set to 4) plus `smartindent`.
+
+### Changed
+
+- Updated `lazy-lock.json`: refreshed the pinned commit for nvim-lspconfig.
+
 ## [0.6.0] - 2026-11-28
 
 ### Added
