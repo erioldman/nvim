@@ -11,3 +11,6 @@ end, { desc = "Dismiss floats and search highlight" })
 -- Toggle file tree
 vim.keymap.set("n", "<leader>e", "<cmd>Neotree toggle<cr>")
 
+-- Full diagnostic message for the line under the cursor
+vim.keymap.set("n", "<leader>d", vim.diagnostic.open_float, { desc = "Show diagnostic" })
+

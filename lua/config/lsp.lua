@@ -5,3 +5,9 @@ vim.lsp.config("*", {
 vim.lsp.enable("ruff")
 vim.lsp.enable("rust_analyzer")
 
+-- Show diagnostic messages inline, worst severity first
+vim.diagnostic.config({
+    virtual_text = { spacing = 2 },
+    severity_sort = true,
+})
+

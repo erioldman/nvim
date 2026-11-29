@@ -12,10 +12,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [tokyonight.nvim](https://github.com/folke/tokyonight.nvim) colorscheme (`night` style), loaded at startup with `termguicolors` enabled.
 - [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) for tree-sitter syntax highlighting: installs the `rust` and `lua` parsers (`:TSUpdate` as the build step) and starts highlighting for those filetypes via a `FileType` autocmd.
 - Rust language server (`rust_analyzer`) enabled via nvim-lspconfig.
+- `<leader>d` opens the full diagnostic message for the line under the cursor (`vim.diagnostic.open_float`).
 
 ### Changed
 
 - `Esc` in Normal mode now also dismisses floating windows (hover, diagnostics) before clearing the search highlight.
+- Diagnostics show inline as virtual text with spacing 2, sorted by worst severity first (`severity_sort`).
 - Updated `lazy-lock.json`: refreshed the pinned commit for nvim-lspconfig.
 
 ## [0.6.0] - 2026-11-28

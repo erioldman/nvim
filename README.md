@@ -93,10 +93,12 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 **`lua/config/keymaps.lua`**
 - Maps `Esc` in Normal mode to dismiss floating windows (hover, diagnostics) and then clear search highlights.
 - Maps `<leader>e` to toggle (hide/unhide) the Neo-tree window.
+- Maps `<leader>d` to show the full diagnostic message for the line under the cursor.
 
 **`lua/config/lsp.lua`**
 - Configures LSP capabilities using Blink's completion capabilities.
 - Enables the Ruff (Python) and rust-analyzer (Rust) language servers.
+- Shows diagnostics inline as virtual text (spacing 2), sorted by worst severity first.
 
 **`lua/plugins/colorscheme.lua`**
 - Adds [tokyonight.nvim](https://github.com/folke/tokyonight.nvim) with the `night` style, loaded at startup (`lazy = false`, priority 1000) and enables `termguicolors`.
