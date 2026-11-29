@@ -90,7 +90,7 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 - Shows hybrid line numbers: absolute on the cursor line, relative everywhere else (`number`, `relativenumber`).
 
 **`lua/config/keymaps.lua`**
-- Maps `Esc` in Normal mode to clear search highlights (`:nohlsearch`).
+- Maps `Esc` in Normal mode to dismiss floating windows (hover, diagnostics) and then clear search highlights.
 - Maps `<leader>e` to toggle (hide/unhide) the Neo-tree window.
 
 **`lua/config/lsp.lua`**

@@ -14,6 +14,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- `Esc` in Normal mode now also dismisses floating windows (hover, diagnostics) before clearing the search highlight.
 - Updated `lazy-lock.json`: refreshed the pinned commit for nvim-lspconfig.
 
 ## [0.6.0] - 2026-11-28
