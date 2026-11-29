@@ -20,6 +20,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - `Esc` in Normal mode now also dismisses floating windows (hover, diagnostics) before clearing the search highlight.
 - Diagnostics show inline as virtual text with spacing 2, sorted by worst severity first (`severity_sort`).
 - Updated `lazy-lock.json`: refreshed the pinned commit for nvim-lspconfig.
+- Updated `lazy-lock.json`: refreshed the pinned commit for nvim-treesitter.
 
 ## [0.6.0] - 2026-11-28
 
