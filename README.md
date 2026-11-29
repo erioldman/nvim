@@ -43,6 +43,7 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 | [mason-lspconfig.nvim](https://github.com/mason-org/mason-lspconfig.nvim) | Mason and LSP integration |
 | [neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim) | File explorer tree |
 | [nvim-surround](https://github.com/kylechui/nvim-surround) | Add, change, and delete surrounding pairs |
+| [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) | Tree-sitter syntax highlighting |
 | [tokyonight.nvim](https://github.com/folke/tokyonight.nvim) | Colorscheme |
 
 ### Language Servers and Tools
@@ -69,7 +70,8 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 │       ├── lsp.lua
 │       ├── mason.lua
 │       ├── neo-tree.lua
-│       └── nvim-surround.lua
+│       ├── nvim-surround.lua
+│       └── treesitter.lua
 └── .gitignore
 ```
 
@@ -97,6 +99,10 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 
 **`lua/plugins/colorscheme.lua`**
 - Adds [tokyonight.nvim](https://github.com/folke/tokyonight.nvim) with the `night` style, loaded at startup (`lazy = false`, priority 1000) and enables `termguicolors`.
+
+**`lua/plugins/treesitter.lua`**
+- Adds [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter), loaded at startup with `:TSUpdate` as the build step.
+- Installs the `rust` and `lua` parsers and starts tree-sitter highlighting for those filetypes via a `FileType` autocmd.
 
 **`lua/plugins/neo-tree.lua`**
 - Adds the Neo-tree file explorer, loaded at startup and opened automatically when Neovim starts.
