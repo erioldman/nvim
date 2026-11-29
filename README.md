@@ -43,6 +43,7 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 | [mason-lspconfig.nvim](https://github.com/mason-org/mason-lspconfig.nvim) | Mason and LSP integration |
 | [neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim) | File explorer tree |
 | [nvim-surround](https://github.com/kylechui/nvim-surround) | Add, change, and delete surrounding pairs |
+| [tokyonight.nvim](https://github.com/folke/tokyonight.nvim) | Colorscheme |
 
 ### Language Servers and Tools
 
@@ -63,6 +64,7 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 │   │   ├── keymaps.lua
 │   │   └── lsp.lua
 │   └── plugins/
+│       ├── colorscheme.lua
 │       ├── blink.lua
 │       ├── lsp.lua
 │       ├── mason.lua
@@ -92,6 +94,9 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 **`lua/config/lsp.lua`**
 - Configures LSP capabilities using Blink's completion capabilities.
 - Enables the Ruff language server.
+
+**`lua/plugins/colorscheme.lua`**
+- Adds [tokyonight.nvim](https://github.com/folke/tokyonight.nvim) with the `night` style, loaded at startup (`lazy = false`, priority 1000) and enables `termguicolors`.
 
 **`lua/plugins/neo-tree.lua`**
 - Adds the Neo-tree file explorer, loaded at startup and opened automatically when Neovim starts.

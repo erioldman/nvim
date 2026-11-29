@@ -9,6 +9,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Added
 
 - Indentation with 4 spaces instead of tabs (`expandtab`, `shiftwidth`, `tabstop`, `softtabstop` all set to 4) plus `smartindent`.
+- [tokyonight.nvim](https://github.com/folke/tokyonight.nvim) colorscheme (`night` style), loaded at startup with `termguicolors` enabled.
 
 ### Changed
 
