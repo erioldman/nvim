@@ -3,4 +3,5 @@ vim.lsp.config("*", {
 })
 
 vim.lsp.enable("ruff")
+vim.lsp.enable("rust_analyzer")
 
