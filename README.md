@@ -37,6 +37,7 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 
 | Plugin | Purpose |
 |---|---|
+| [auto-save.nvim](https://github.com/okuuva/auto-save.nvim) | Autosaves modified buffers |
 | [blink.cmp](https://github.com/Saghen/blink.cmp) | Completion engine |
 | [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig) | LSP configurations |
 | [mason.nvim](https://github.com/mason-org/mason.nvim) | External tool installer |
@@ -67,6 +68,7 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 │   │   └── lsp.lua
 │   └── plugins/
 │       ├── colorscheme.lua
+│       ├── auto-save.lua
 │       ├── blink.lua
 │       ├── lsp.lua
 │       ├── mason.lua
@@ -99,6 +101,9 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 - Configures LSP capabilities using Blink's completion capabilities.
 - Enables the Ruff (Python) and rust-analyzer (Rust) language servers.
 - Shows diagnostics inline as virtual text (spacing 2), sorted by worst severity first.
+
+**`lua/plugins/auto-save.lua`**
+- Adds [auto-save.nvim](https://github.com/okuuva/auto-save.nvim) with default settings, lazy-loaded on `InsertLeave` and `TextChanged`.
 
 **`lua/plugins/colorscheme.lua`**
 - Adds [tokyonight.nvim](https://github.com/folke/tokyonight.nvim) with the `night` style, loaded at startup (`lazy = false`, priority 1000) and enables `termguicolors`.

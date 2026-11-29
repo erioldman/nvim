@@ -13,6 +13,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) for tree-sitter syntax highlighting: installs the `rust` and `lua` parsers (`:TSUpdate` as the build step) and starts highlighting for those filetypes via a `FileType` autocmd.
 - Rust language server (`rust_analyzer`) enabled via nvim-lspconfig.
 - `<leader>d` opens the full diagnostic message for the line under the cursor (`vim.diagnostic.open_float`).
+- [auto-save.nvim](https://github.com/okuuva/auto-save.nvim) saves modified buffers automatically when leaving insert mode or on text change (`InsertLeave`, `TextChanged`).
 
 ### Changed
 
