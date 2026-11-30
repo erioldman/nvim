@@ -91,6 +91,7 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 - Wraps long lines at word boundaries (`wrap`, `linebreak`).
 - Lets `h` and `l` cross line boundaries (`whichwrap`).
 - Shows hybrid line numbers: absolute on the cursor line, relative everywhere else (`number`, `relativenumber`).
+- Indents with 4 spaces instead of tabs (`expandtab`, `shiftwidth`, `tabstop`, `softtabstop` set to 4, plus `smartindent`).
 
 **`lua/config/keymaps.lua`**
 - Maps `Esc` in Normal mode to dismiss floating windows (hover, diagnostics) and then clear search highlights.
@@ -129,7 +130,7 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 - Mappings: `ys{motion}{char}` adds a surrounding pair, `cs{old}{new}` changes it, `ds{char}` deletes it.
 
 **`lua/plugins/`**
-- Contains individual plugin specifications for Blink, LSP configuration, Mason, Neo-tree, and nvim-surround.
+- Contains individual plugin specifications, one file per plugin.
 
 **`lazy-lock.json`**
 - Records exact plugin versions and commits for reproducible installations.
