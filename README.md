@@ -54,6 +54,7 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 | [Pyright](https://github.com/microsoft/pyright) | Python language server |
 | [Ruff](https://github.com/astral-sh/ruff) | Python linting and code actions |
 | [rust-analyzer](https://github.com/rust-lang/rust-analyzer) | Rust language server |
+| [gopls](https://github.com/golang/tools/tree/master/gopls) | Go language server |
 
 ## Configuration Structure
 
@@ -100,7 +101,7 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 
 **`lua/config/lsp.lua`**
 - Configures LSP capabilities using Blink's completion capabilities.
-- Enables the Ruff (Python) and rust-analyzer (Rust) language servers.
+- Enables the Ruff (Python), rust-analyzer (Rust), and gopls (Go) language servers.
 - Shows diagnostics inline as virtual text (spacing 2), sorted by worst severity first.
 
 **`lua/plugins/auto-save.lua`**
@@ -111,7 +112,7 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 
 **`lua/plugins/treesitter.lua`**
 - Adds [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter), loaded at startup with `:TSUpdate` as the build step.
-- Installs the `rust` and `lua` parsers and starts tree-sitter highlighting for those filetypes via a `FileType` autocmd.
+- Installs the `rust`, `lua`, `go`, `gomod`, and `gosum` parsers and starts tree-sitter highlighting for those filetypes via a `FileType` autocmd.
 
 **`lua/plugins/neo-tree.lua`**
 - Adds the Neo-tree file explorer, loaded at startup and opened automatically when Neovim starts.
