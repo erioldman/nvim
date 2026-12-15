@@ -102,6 +102,30 @@ return {
                             require("neo-tree.sources.filesystem.commands").open(state)
                         end
                     end, nowait = true },
+                    ["l"] = function(state)
+                        local node = state.tree:get_node()
+                        if node and node.type == "directory" then
+                            require("neo-tree.sources.filesystem.commands").toggle_node(state)
+                        else
+                            require("neo-tree.sources.filesystem.commands").open(state)
+                        end
+                    end,
+                    ["h"] = function(state)
+                        local node = state.tree:get_node()
+                        if not node then
+                            return
+                        end
+                        local target = node
+                        if node.type ~= "directory" or not node:is_expanded() then
+                            target = state.tree:get_node(node:get_parent_id())
+                        end
+                        if not target or target.type ~= "directory" or not target:is_expanded() then
+                            return
+                        end
+                        target:collapse()
+                        require("neo-tree.ui.renderer").redraw(state)
+                        require("neo-tree.ui.renderer").focus_node(state, target:get_id(), true)
+                    end,
                     ["-"] = function(state)
                         local node = state.tree:get_node()
                         if not node then

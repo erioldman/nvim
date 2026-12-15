@@ -16,6 +16,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - `<leader>d` opens the full diagnostic message for the line under the cursor (`vim.diagnostic.open_float`).
 - [auto-save.nvim](https://github.com/okuuva/auto-save.nvim) saves modified buffers automatically when leaving insert mode or on text change (`InsertLeave`, `TextChanged`).
 - [autoclose.nvim](https://github.com/m4xshen/autoclose.nvim) inserts matching closing brackets and quotes automatically, lazy-loaded on `InsertEnter`, with `pair_spaces` enabled.
+- Neo-tree tree navigation: `l` opens the selected file or expands the folder under the cursor; `h` collapses the expanded folder under the cursor — on a file or collapsed folder it collapses and focuses the parent folder (no-op at the root).
 
 ### Changed
 

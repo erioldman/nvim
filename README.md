@@ -125,6 +125,8 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 - Roots the tree at the launched file's directory (current directory when no file is given) and reveals the file in the tree.
 - Shows hidden (dot)files and gitignored files (e.g. `__pycache__`), so visibility is consistent everywhere.
 - `Space` in the tree opens the selected file or toggles the directory under the cursor (with `nowait`, so it fires instantly).
+- `l` opens the selected file or expands the folder under the cursor.
+- `h` collapses the expanded folder under the cursor; on a file or a collapsed folder it collapses and focuses the parent folder (no-op at the root).
 - `-` moves the cursor to the parent directory and collapses the directory you were in; at the root it is a no-op.
 - `gg` moves the cursor to the root and collapses every directory, keeping the root expanded.
 - Search (`/`) jumps the cursor to the first match while typing — folders and files whose name contains the term (case-insensitive).
