@@ -38,6 +38,7 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 | Plugin | Purpose |
 |---|---|
 | [auto-save.nvim](https://github.com/okuuva/auto-save.nvim) | Autosaves modified buffers |
+| [autoclose.nvim](https://github.com/m4xshen/autoclose.nvim) | Inserts matching closing brackets and quotes |
 | [blink.cmp](https://github.com/Saghen/blink.cmp) | Completion engine |
 | [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig) | LSP configurations |
 | [mason.nvim](https://github.com/mason-org/mason.nvim) | External tool installer |
@@ -70,6 +71,7 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 │   └── plugins/
 │       ├── colorscheme.lua
 │       ├── auto-save.lua
+│       ├── autoclose.lua
 │       ├── blink.lua
 │       ├── lsp.lua
 │       ├── mason.lua
@@ -106,6 +108,10 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 
 **`lua/plugins/auto-save.lua`**
 - Adds [auto-save.nvim](https://github.com/okuuva/auto-save.nvim) with default settings, lazy-loaded on `InsertLeave` and `TextChanged`.
+
+**`lua/plugins/autoclose.lua`**
+- Adds [autoclose.nvim](https://github.com/m4xshen/autoclose.nvim), lazy-loaded on `InsertEnter`, which inserts the matching closing bracket or quote as you type.
+- `pair_spaces` is enabled, so a Space between an empty pair keeps the closing character in place (typing a Space inside `()` doesn't jump over the closing paren on the next keypress).
 
 **`lua/plugins/colorscheme.lua`**
 - Adds [tokyonight.nvim](https://github.com/folke/tokyonight.nvim) with the `night` style, loaded at startup (`lazy = false`, priority 1000) and enables `termguicolors`.

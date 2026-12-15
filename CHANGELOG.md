@@ -15,6 +15,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Go language server (`gopls`) enabled via nvim-lspconfig.
 - `<leader>d` opens the full diagnostic message for the line under the cursor (`vim.diagnostic.open_float`).
 - [auto-save.nvim](https://github.com/okuuva/auto-save.nvim) saves modified buffers automatically when leaving insert mode or on text change (`InsertLeave`, `TextChanged`).
+- [autoclose.nvim](https://github.com/m4xshen/autoclose.nvim) inserts matching closing brackets and quotes automatically, lazy-loaded on `InsertEnter`, with `pair_spaces` enabled.
 
 ### Changed
 
@@ -22,6 +23,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Diagnostics show inline as virtual text with spacing 2, sorted by worst severity first (`severity_sort`).
 - Updated `lazy-lock.json`: refreshed the pinned commit for nvim-lspconfig.
 - Updated `lazy-lock.json`: refreshed the pinned commit for nvim-treesitter.
+- Updated `lazy-lock.json`: added the autoclose.nvim pin and refreshed the pinned commits for nvim-web-devicons and tokyonight.
 
 ## [0.6.0] - 2026-11-28
 
