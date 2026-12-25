@@ -17,6 +17,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [auto-save.nvim](https://github.com/okuuva/auto-save.nvim) saves modified buffers automatically when leaving insert mode or on text change (`InsertLeave`, `TextChanged`).
 - [autoclose.nvim](https://github.com/m4xshen/autoclose.nvim) inserts matching closing brackets and quotes automatically, lazy-loaded on `InsertEnter`, with `pair_spaces` enabled.
 - Neo-tree tree navigation: `l` opens the selected file or expands the folder under the cursor; `h` collapses the expanded folder under the cursor — on a file or collapsed folder it collapses and focuses the parent folder (no-op at the root).
+- [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim) with staged signs, hunk actions, inline hunk preview, blame, and a diff view (`diffthis` split): `]h`/`[h` navigate hunks with wrap-around, `<leader>hs` stages the current hunk and jumps to the next, `<leader>hr` resets the hunk, `<leader>hS` stages the buffer, `<leader>hu` undoes the last staged hunk, `<leader>hR` resets the buffer, `<leader>hp` previews the hunk inline, `<leader>hb` shows line blame, `<leader>hd` toggles the diff view, `<leader>hD` diffs against `HEAD~`, and `ih` selects a hunk.
+- Gitsigns diff view: closes automatically when no unstaged hunks remain in the file, folds only untouched lines (6-line context) while keeping staged lines visible for unstaging, unfolds the main file when closed, and keeps line wrapping enabled in diff windows.
 
 ### Changed
 

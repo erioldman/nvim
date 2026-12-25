@@ -40,6 +40,7 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 | [auto-save.nvim](https://github.com/okuuva/auto-save.nvim) | Autosaves modified buffers |
 | [autoclose.nvim](https://github.com/m4xshen/autoclose.nvim) | Inserts matching closing brackets and quotes |
 | [blink.cmp](https://github.com/Saghen/blink.cmp) | Completion engine |
+| [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim) | Git signs, hunk actions, and diff view |
 | [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig) | LSP configurations |
 | [mason.nvim](https://github.com/mason-org/mason.nvim) | External tool installer |
 | [mason-lspconfig.nvim](https://github.com/mason-org/mason-lspconfig.nvim) | Mason and LSP integration |
@@ -73,6 +74,7 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 │       ├── auto-save.lua
 │       ├── autoclose.lua
 │       ├── blink.lua
+│       ├── gitsigns.lua
 │       ├── lsp.lua
 │       ├── mason.lua
 │       ├── neo-tree.lua
@@ -133,6 +135,12 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 - `C-n` / `C-p` cycle to the next/previous match while the search box is open, with wrap-around.
 - Enter opens the match: files open in the editor, folders expand in place; the filter is cleared, the full tree is restored, and the tree cursor is on the match, centered at or above the middle of the window.
 - Toggled with `<leader>e` or `:Neotree`.
+
+**`lua/plugins/gitsigns.lua`**
+- Adds [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim) with staged signs enabled (`signs_staged_enable`), hunk actions, inline hunk preview, line blame, and a diff view (`diffthis`, split below-right).
+- Mappings: `]h` / `[h` navigate hunks with wrap-around (including diff mode); `<leader>hs` stages the current hunk (then jumps to the next hunk) or the visual selection; `<leader>hr` resets the hunk; `<leader>hS` stages the buffer; `<leader>hu` undoes the last staged hunk; `<leader>hR` resets the buffer; `<leader>hp` previews the hunk inline; `<leader>hb` shows full blame for the line; `<leader>hd` toggles the diff view; `<leader>hD` diffs against `HEAD~`; `ih` selects the hunk in operator/visual mode.
+- The diff view closes automatically when the current file has no unstaged hunks left, folds only untouched lines (6-line context) while keeping staged lines visible for unstaging, unfolds the main file when closed, and keeps line wrapping enabled in diff windows.
+- Staging, resetting, staging buffer, undoing a staged hunk, and resetting the buffer refresh the Neo-tree file list.
 
 **`lua/plugins/nvim-surround.lua`**
 - Adds [nvim-surround](https://github.com/kylechui/nvim-surround) with default settings, lazy-loaded on `VeryLazy`.
