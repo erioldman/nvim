@@ -29,6 +29,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Updated `lazy-lock.json`: refreshed the pinned commit for nvim-lspconfig.
 - Updated `lazy-lock.json`: refreshed the pinned commit for nvim-treesitter.
 - Updated `lazy-lock.json`: added the autoclose.nvim pin and refreshed the pinned commits for nvim-web-devicons and tokyonight.
+- Updated `lazy-lock.json`: added aerial.nvim and gitsigns.nvim pins and refreshed the pinned commits for nvim-lspconfig, nvim-treesitter, nvim-web-devicons, and tokyonight.
 
 ## [0.6.0] - 2026-11-28
 
