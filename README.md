@@ -37,6 +37,7 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 
 | Plugin | Purpose |
 |---|---|
+| [aerial.nvim](https://github.com/stevearc/aerial.nvim) | Outline panel for code symbols |
 | [auto-save.nvim](https://github.com/okuuva/auto-save.nvim) | Autosaves modified buffers |
 | [autoclose.nvim](https://github.com/m4xshen/autoclose.nvim) | Inserts matching closing brackets and quotes |
 | [blink.cmp](https://github.com/Saghen/blink.cmp) | Completion engine |
@@ -71,6 +72,7 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 │   │   └── lsp.lua
 │   └── plugins/
 │       ├── colorscheme.lua
+│       ├── aerial.lua
 │       ├── auto-save.lua
 │       ├── autoclose.lua
 │       ├── blink.lua
@@ -107,6 +109,12 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 - Configures LSP capabilities using Blink's completion capabilities.
 - Enables the Ruff (Python), rust-analyzer (Rust), and gopls (Go) language servers.
 - Shows diagnostics inline as virtual text (spacing 2), sorted by worst severity first.
+
+**`lua/plugins/aerial.lua`**
+- Adds [aerial.nvim](https://github.com/stevearc/aerial.nvim) as an outline panel below Neo-tree, sharing the left sidebar 50/50 in height (rebalanced on resize).
+- The outline stays closed on files without symbols (e.g. `.gitignore`, README with no displayed symbols) and opens automatically when symbols are available.
+- `<leader>o` focuses the outline or reopens it after closing; `q` closes the outline and keeps it closed for that file until you switch files or press `<leader>o`.
+- Uses aerial's default outline keymaps: `<CR>` jump to symbol, `<C-v>`/`<C-s>` jump in split, `p` scroll without leaving, `<C-j>`/`<C-k>` move and scroll, `{`/`}` previous/next symbol, `[[`/`]]` up/down tree, `o`/`O` toggle, `l`/`L` expand, `h`/`H` collapse, `zr`/`zm` fold level, `zR`/`zM` expand/collapse all, `zx`/`zX` sync folds, `g?` help, `q` close.
 
 **`lua/plugins/auto-save.lua`**
 - Adds [auto-save.nvim](https://github.com/okuuva/auto-save.nvim) with default settings, lazy-loaded on `InsertLeave` and `TextChanged`.

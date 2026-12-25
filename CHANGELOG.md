@@ -19,6 +19,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Neo-tree tree navigation: `l` opens the selected file or expands the folder under the cursor; `h` collapses the expanded folder under the cursor — on a file or collapsed folder it collapses and focuses the parent folder (no-op at the root).
 - [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim) with staged signs, hunk actions, inline hunk preview, blame, and a diff view (`diffthis` split): `]h`/`[h` navigate hunks with wrap-around, `<leader>hs` stages the current hunk and jumps to the next, `<leader>hr` resets the hunk, `<leader>hS` stages the buffer, `<leader>hu` undoes the last staged hunk, `<leader>hR` resets the buffer, `<leader>hp` previews the hunk inline, `<leader>hb` shows line blame, `<leader>hd` toggles the diff view, `<leader>hD` diffs against `HEAD~`, and `ih` selects a hunk.
 - Gitsigns diff view: closes automatically when no unstaged hunks remain in the file, folds only untouched lines (6-line context) while keeping staged lines visible for unstaging, unfolds the main file when closed, and keeps line wrapping enabled in diff windows.
+- [aerial.nvim](https://github.com/stevearc/aerial.nvim) outline panel below Neo-tree sharing the left sidebar 50/50 in height: stays closed on files without symbols, reopens/focuses with `<leader>o`, closes with `q`, and uses aerial's default outline keymaps.
 
 ### Changed
 
