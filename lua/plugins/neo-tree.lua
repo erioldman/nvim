@@ -85,6 +85,7 @@ return {
             end
         end,
         opts = {
+            open_files_do_not_replace_types = { "terminal", "Trouble", "qf", "edgy", "aerial", "nofile" },
             filesystem = {
                 filtered_items = {
                     hide_dotfiles = false,
@@ -194,6 +195,15 @@ return {
                     local has_file = args.file ~= ""
                     local dir = has_file and vim.fn.fnamemodify(args.file, ":p:h") or vim.uv.cwd()
                     require("neo-tree.command").execute({ action = "show", dir = dir, reveal = has_file })
+                end,
+            })
+            vim.api.nvim_create_autocmd({ "ShellCmdPost", "FocusGained" }, {
+                callback = function()
+                    vim.schedule(function()
+                        pcall(function()
+                            require("neo-tree.sources.manager").refresh("filesystem")
+                        end)
+                    end)
                 end,
             })
         end,

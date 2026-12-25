@@ -143,6 +143,8 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 - `C-n` / `C-p` cycle to the next/previous match while the search box is open, with wrap-around.
 - Enter opens the match: files open in the editor, folders expand in place; the filter is cleared, the full tree is restored, and the tree cursor is on the match, centered at or above the middle of the window.
 - Toggled with `<leader>e` or `:Neotree`.
+- Files opened from Neo-tree do not replace special windows such as `terminal`, `aerial`, or `nofile` (`open_files_do_not_replace_types`).
+- Refreshes the filesystem tree after shell commands (`ShellCmdPost`) and when Neovim regains focus (`FocusGained`).
 
 **`lua/plugins/gitsigns.lua`**
 - Adds [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim) with staged signs enabled (`signs_staged_enable`), hunk actions, inline hunk preview, line blame, and a diff view (`diffthis`, split below-right).
