@@ -12,6 +12,7 @@
   "nvim-lspconfig": { "branch": "master", "commit": "69e09c3172550c5c345ebdde6e57e9967733c0d9" },
   "nvim-surround": { "branch": "main", "commit": "8b47db616ef658b8fc27e61db2896aa2f40134de" },
   "nvim-treesitter": { "branch": "main", "commit": "0ea9b65612c28ea189430686c57c37df9b0b9551" },
+  "nvim-treesitter-context": { "branch": "master", "commit": "31ec3ecf0e9b3b62d6e725e4aeba5c4d19699800" },
   "nvim-web-devicons": { "branch": "master", "commit": "a4ae0b8c865d28e45eb364168ec0548cc54ab82b" },
   "plenary.nvim": { "branch": "master", "commit": "74b06c6c75e4eeb3108ec01852001636d85a932b" },
   "tokyonight.nvim": { "branch": "main", "commit": "590951094a8f0b422b17c45788500fd719de86aa" }

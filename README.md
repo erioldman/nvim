@@ -48,6 +48,7 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 | [neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim) | File explorer tree |
 | [nvim-surround](https://github.com/kylechui/nvim-surround) | Add, change, and delete surrounding pairs |
 | [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) | Tree-sitter syntax highlighting |
+| [nvim-treesitter-context](https://github.com/nvim-treesitter/nvim-treesitter-context) | Sticky context for enclosing scopes |
 | [tokyonight.nvim](https://github.com/folke/tokyonight.nvim) | Colorscheme |
 
 ### Language Servers and Tools
@@ -81,7 +82,8 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 │       ├── mason.lua
 │       ├── neo-tree.lua
 │       ├── nvim-surround.lua
-│       └── treesitter.lua
+│       ├── treesitter.lua
+│       └── treesitter-context.lua
 └── .gitignore
 ```
 
@@ -129,6 +131,10 @@ No predefined distribution or plugin collection is used. Every plugin is explici
 **`lua/plugins/treesitter.lua`**
 - Adds [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter), loaded at startup with `:TSUpdate` as the build step.
 - Installs the `rust`, `lua`, `go`, `gomod`, and `gosum` parsers and starts tree-sitter highlighting for those filetypes via a `FileType` autocmd.
+
+**`lua/plugins/treesitter-context.lua`**
+- Adds [nvim-treesitter-context](https://github.com/nvim-treesitter/nvim-treesitter-context), loaded at startup.
+- Keeps the enclosing scope's header (such as a function signature) pinned to the top of the window when it scrolls out of view, using `mode = "topline"` so the context follows the top visible line.
 
 **`lua/plugins/neo-tree.lua`**
 - Adds the Neo-tree file explorer, loaded at startup and opened automatically when Neovim starts.

@@ -21,6 +21,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Gitsigns diff view: closes automatically when no unstaged hunks remain in the file, folds only untouched lines (6-line context) while keeping staged lines visible for unstaging, unfolds the main file when closed, and keeps line wrapping enabled in diff windows.
 - [aerial.nvim](https://github.com/stevearc/aerial.nvim) outline panel below Neo-tree sharing the left sidebar 50/50 in height: stays closed on files without symbols, reopens/focuses with `<leader>o`, closes with `q`, and uses aerial's default outline keymaps.
 - Neo-tree: files opened from the tree do not replace special windows (`terminal`, `Trouble`, `qf`, `edgy`, `aerial`, `nofile`), and the filesystem tree refreshes on `ShellCmdPost` and `FocusGained`.
+- [nvim-treesitter-context](https://github.com/nvim-treesitter/nvim-treesitter-context): keeps the enclosing scope's header (e.g. a function signature) pinned at the top of the window when scrolled out of view, following the top visible line (`mode = "topline"`).
 
 ### Changed
 
@@ -30,6 +31,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Updated `lazy-lock.json`: refreshed the pinned commit for nvim-treesitter.
 - Updated `lazy-lock.json`: added the autoclose.nvim pin and refreshed the pinned commits for nvim-web-devicons and tokyonight.
 - Updated `lazy-lock.json`: added aerial.nvim and gitsigns.nvim pins and refreshed the pinned commits for nvim-lspconfig, nvim-treesitter, nvim-web-devicons, and tokyonight.
+- Updated `lazy-lock.json`: added the nvim-treesitter-context pin.
 
 ## [0.6.0] - 2026-11-28
 
